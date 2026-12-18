@@ -61,22 +61,24 @@ sol = solve(prob, ddeabm(); dt = 1 // 2^(4))
 
 sol = solve(prob, ddebdf(); dt = 1 // 2^(4))
 
-@testset "SciMLBase.alg_spec metadata" begin
-    for (alg_type, expected_id, expected_mm, expected_dense) in (
-            (dopri5, :dopri5, false, true),
-            (dop853, :dop853, false, true),
-            (odex, :odex, false, false),
-            (ddeabm, :ddeabm, false, false),
-            (radau, :radau, true, true),
-            (rodas, :rodas, true, false),
-            (seulex, :seulex, true, false),
-        )
-        spec = SciMLBase.alg_spec(alg_type)
-        @test spec isa SciMLBase.ODEAlgSpec
-        @test spec.id === expected_id
-        @test spec.provider === :odeinterface
-        @test spec.mass_matrix === expected_mm
-        @test spec.dense === expected_dense
-        @test SciMLBase.alg_spec(alg_type()) === spec
+if isdefined(SciMLBase, :alg_spec) && isdefined(SciMLBase, :ODEAlgSpec)
+    @testset "SciMLBase.alg_spec metadata" begin
+        for (alg_type, expected_id, expected_mm, expected_dense) in (
+                (dopri5, :dopri5, false, true),
+                (dop853, :dop853, false, true),
+                (odex, :odex, false, false),
+                (ddeabm, :ddeabm, false, false),
+                (radau, :radau, true, true),
+                (rodas, :rodas, true, false),
+                (seulex, :seulex, true, false),
+            )
+            spec = SciMLBase.alg_spec(alg_type)
+            @test spec isa SciMLBase.ODEAlgSpec
+            @test spec.id === expected_id
+            @test spec.provider === :odeinterface
+            @test spec.mass_matrix === expected_mm
+            @test spec.dense === expected_dense
+            @test SciMLBase.alg_spec(alg_type()) === spec
+        end
     end
 end
