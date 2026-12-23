@@ -1,12 +1,12 @@
 # ODEInterfaceDiffEq
 
-[![Join the chat at https://gitter.im/JuliaDiffEq/Lobby](https://badges.gitter.im/JuliaDiffEq/Lobby.svg)](https://gitter.im/JuliaDiffEq/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![Build Status](https://github.com/SciML/ODEInterfaceDiffEq.jl/workflows/CI/badge.svg)](https://github.com/SciML/ODEInterfaceDiffEq.jl/actions?query=workflow%3ACI)
+[![Join the chat at https://julialang.zulipchat.com #sciml-bridged](https://img.shields.io/static/v1?label=Zulip&message=chat&color=9558b2&labelColor=389826)](https://julialang.zulipchat.com/#narrow/stream/279055-sciml-bridged)
+[![Build Status](https://github.com/SciML/ODEInterfaceDiffEq.jl/actions/workflows/Tests.yml/badge.svg)](https://github.com/SciML/ODEInterfaceDiffEq.jl/actions/workflows/Tests.yml)
 [![Coverage Status](https://coveralls.io/repos/SciML/ODEInterfaceDiffEq.jl/badge.svg?branch=master&service=github)](https://coveralls.io/github/SciML/ODEInterfaceDiffEq.jl?branch=master)
-[![codecov.io](http://codecov.io/github/SciML/ODEInterfaceDiffEq.jl/coverage.svg?branch=master)](http://codecov.io/github/SciML/ODEInterfaceDiffEq.jl?branch=master)
+[![codecov.io](https://codecov.io/gh/SciML/ODEInterfaceDiffEq.jl/coverage.svg?branch=master)](https://codecov.io/gh/SciML/ODEInterfaceDiffEq.jl?branch=master)
 
 This package contains bindings for ODEInterface.jl to allow it to be used with the
-JuliaDiffEq common interface. For more information on using the solvers from this
+SciML common interface. For more information on using the solvers from this
 package, see the [DifferentialEquations.jl documentation](https://docs.sciml.ai/DiffEqDocs/stable/).
 
 ## Installation
