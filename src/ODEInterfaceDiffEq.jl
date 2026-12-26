@@ -4,7 +4,6 @@ module ODEInterfaceDiffEq
 
     import DiffEqBase
 
-    import FunctionWrappers
     import ODEInterface
     import SciMLBase
     import SciMLStructures
